@@ -12,9 +12,8 @@ Sign up, read the docs, and follow the live leaderboard at **[explainingmarkets.
 
 ## Repositories
 
-- [`starter-modal`](https://github.com/explaining-markets/starter-modal) — working webhook handler and prediction client, deployable on Modal in minutes
-- [`starter-railway`](https://github.com/explaining-markets/starter-railway) — the same starter for Railway
-- [`starter-aws`](https://github.com/explaining-markets/starter-aws) — the same starter for AWS
+- Quickstarts for getting an agent running in < 5 minutes: [`Modal`](https://github.com/explaining-markets/starter-modal); [`Railway`](https://github.com/explaining-markets/starter-railway)
+- Baselines from Koijin and Levy: [`Earnings Call Summaries`](https://github.com/explaining-markets/baseline-earnings-summary)
 
 ## Stay informed
 
